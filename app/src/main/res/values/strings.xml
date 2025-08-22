@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Carte de Fête</string>
+    <string name="fete_message">Happy Birthday Sam !</string>
+    <string name="fete_signature">From Emma</string>
+</resources>
